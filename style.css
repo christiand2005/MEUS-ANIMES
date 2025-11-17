@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Tangerine:wght@400;700&display=swap');
+
+:root {
+   --cor-principal: #ff3131;
+   --cor-secundaria: #545454;
+   --cor-terciaria: #737373;
+   --cor-fundo: #F5F5F5;
+   --cor-fundo-escuro: #E0E0E0;
+   --cor-texto-principal: #333333;
+   --cor-texto-secundario: #666666;
+}
+
+* {
+   font-family: Arimo, Arial, Helvetica, sans-serif;
+   font-size: 16px;
+   line-height: 1.75;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   /* list-style: none; */
+   text-decoration: none;
+   color: var(--cor-texto-principal);
+}
+
+body{
+   background-color: var(--cor-fundo-escuro);
+}
+
+.cabecalho{
+   position: sticky;
+   top: 0;
+
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 2px solid rgba(255, 49, 49, 0.7);
+}
+
+.menu-navegacao{
+   display: flex;
+   gap: 60px;
+   margin-right: 60px;
+   list-style: none;
+}
+
+main, header, section, footer{
+   background-color: var(--cor-fundo);
+   max-width: 1400px;
+   margin: 0 auto;
+}
+
+header{
+   padding: 2rem;
+}
+
+.menu-navegacao a{
+   font-weight: 600;
+   font-size: 1.25rem;
+   border: 1px solid var(--cor-principal);
+   border-radius: 10px;
+   padding: 10px;
+   box-shadow: 2px 2px 5px black;
+   transition: 0.3s;
+}
+
+.menu-navegacao a:hover{
+   color: var(--cor-principal);
+   border-color: var(--cor-fundo);
+}
+
+.logo{
+   width: 250px;
+}
+
+#home{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   text-align: center;
+   gap: 70px;
+   background-color: var(--cor-fundo);
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.img-tanjiro img{
+   width: 400px;
+}
+
+.destaque{
+   font-size: 1.5rem;
+   color: var(--cor-principal);
+   margin-bottom: 10px;
+}
+
+h1{
+   font-size: 4.5rem;
+   line-height: 1;
+   color: var(--cor-texto-principal);
+   margin: 20px 0;
+   text-align: left;
+}
+
+section{
+   border-bottom: 2px solid rgba(255, 49, 49, 0.7);
+   padding: 6rem;
+}
+
+.home-texto{
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   align-items: center;
+   /* max-height: 650px; */
+}
+
+
+.btn{
+   display: inline-block;
+   cursor: pointer;
+   padding: 15px 30px;
+   background-color: var(--cor-principal);
+   color: #fff;
+   font-weight: bold;
+   border-radius: 5px;
+   margin-top: 20px;
+   transition: background-color 0.3s ease;
+}
+
+.btn:hover{
+   box-shadow: 2px 2px 5px black;
+}
+
+.img-sobre-mim img {
+   width: 350px;
+   border-radius: 50%;
+   box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.4);}
+
+#sobre{
+   
+
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   gap: 70px;
+   text-align: left;
+}
+
+h2 {
+   color: var(--cor-principal);
+   font-size: 2.5rem;
+}
+
+.lista-animes{
+   margin-left: 50px;
+}
+
+.img-animes{
+   width: 600px;
+}
+
+#animes, #perguntas, #contato{
+   display: flex;
+   gap: 70px;
+}
+
+summary{
+   cursor: pointer;
+}
+
+details{
+   padding: 1rem; }
+
+.perguntas-respostas{
+   background-color: var(--cor-fundo-escuro);
+   border-radius: 20px;
+}
+
+.formulario{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+}
+
+.contato-form{
+   width: 700px;
+}
+
+.formulario textarea{
+   resize: none;
+   height: 100px;
+}
+
+
+
+input[type='submit']{
+   /* background-color: rebeccapurple; */
+   width: 150px;
+}
+
+
+.img-telefone{
+   width: 600px;
+   border-radius: 25px;
+}
+
+.desenvolvedor {
+   font-family: Tangerine;
+   font-size: 1.7rem;
+   color: var(--cor-texto-principal);
+}
+
+
+
+
+
+footer{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 20px;
+   padding: 20px 0;
+}
+
+.contato-form{
+   order: -1;
+}
+
+
+
+
+
+/* Adicionando responsividade para os elementos da tela 540px, 960px e 1320px*/
+@media (min-width: 200px) and (max-width:1320px){
+   .cabecalho{
+      justify-content: center;
+   }
+   main,   header,   section,   footer {
+      max-width: 540px;   }
+
+   .menu-navegacao, .seta-voltar {
+      display: none;   }
+
+   #home,   #sobre,   #animes,   #perguntas,   #contato {
+      flex-direction: column;      
+      text-align: center;
+      justify-content: center;
+      align-items: center;   }
+
+   .logo{
+      width: 160px;   }
+
+.img-tanjiro{
+   width: 200px;
+}
+
+   .img-animes,   .img-telefone {
+      width: 300px;   }
+
+   .contato-mensagem {
+      width: 400px;   }
+
+}
+
+
+@media (mAX-width: 540px){
+   
+   main,
+   header,
+   section,
+   footer {
+      max-width: 540px;
+   }
+     .logo{
+      width: 120px;   }
+
+      .home-texto h1{
+         font-size: 2.25rem;
+      }
+
+  
+
+}
+
+@media (max-width: 960px){
+   main,   header,   section,   footer {
+      max-width: 960px;   }
+      
+
+}
+
+
+@media (min-width: 961px) and (max-width: 1320px){
+   .menu-navegacao, .seta-voltar {
+      display: flex;   }
+
+
+   main,   header,   section,   footer {
+      max-width: 1320px;   }
+       .home-texto h1{
+         font-size: 3.5rem;
+      }
+
+
+}
